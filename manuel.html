@@ -31,18 +31,17 @@
       <button id="btn-generate" type="button">Generar link de afiliado</button>
 
       <div id="error" class="error" role="alert" hidden></div>
+    </section>
 
-      <div id="result" class="result" hidden>
-        <span class="result-label">Listo, este es tu link</span>
-        <code id="result-url" class="result-url"></code>
-        <div class="actions">
-          <button id="btn-copy" type="button" class="secondary">Copiar</button>
-          <a id="link-open" href="#" target="_blank" rel="noopener noreferrer">Abrir</a>
-        </div>
+    <section class="history-wrap" aria-label="Links generados">
+      <p id="empty" class="empty">Aún no has generado ningún link.</p>
+      <ul id="history" class="history"></ul>
+      <div id="clear-wrap" class="clear-wrap" hidden>
+        <button id="btn-clear" type="button" class="ghost">Limpiar historial</button>
       </div>
     </section>
 
-    <p class="footer">Sin tracking, sin servidor. Tu link se arma 100% en tu navegador.</p>
+    <p class="footer">Sin tracking, sin servidor. Todo se arma 100% en tu navegador.</p>
   </main>
 
   <script>
