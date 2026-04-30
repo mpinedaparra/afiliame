@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="description" content="Generador de links de afiliado de Buscalibre — Seba." />
+  <meta name="robots" content="noindex" />
+  <title>Afiliame · Seba</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header class="header">
+      <h1>Afili<span class="accent">ame</span></h1>
+      <span class="user-pill">Seba</span>
+    </header>
+
+    <section class="card" aria-label="Generador de link de afiliado">
+      <label for="input-url">Pega el link del producto Buscalibre</label>
+      <input
+        id="input-url"
+        type="url"
+        inputmode="url"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        placeholder="https://www.buscalibre.cl/libro-..."
+      />
+
+      <button id="btn-generate" type="button">Generar link de afiliado</button>
+
+      <div id="error" class="error" role="alert" hidden></div>
+
+      <div id="result" class="result" hidden>
+        <span class="result-label">Listo, este es tu link</span>
+        <code id="result-url" class="result-url"></code>
+        <div class="actions">
+          <button id="btn-copy" type="button" class="secondary">Copiar</button>
+          <a id="link-open" href="#" target="_blank" rel="noopener noreferrer">Abrir</a>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer">Sin tracking, sin servidor. Tu link se arma 100% en tu navegador.</p>
+  </main>
+
+  <script>
+    window.AFFILIATE_ID = "01104916254dae5492be";
+    window.AFFILIATE_NAME = "Seba";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
